@@ -124,6 +124,11 @@ gpu-cu11 = [
     "onnx>=1.15.0,<1.16.1",
     "onnxruntime-gpu>=1.15.0,<1.19.0; platform_system != 'Darwin'",
 ]
+# MLX backend (Apple Silicon / macOS only) — enables SAM 3 via mlx-vlm
+mlx = [
+    "mlx>=0.21.0; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "mlx-vlm>=0.4.3; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
 
 [project.urls]
 "Source" = "https://github.com/CVHub520/X-AnyLabeling"
@@ -147,6 +152,10 @@ conflicts = [
     [
         { extra = "gpu" },
         { extra = "gpu-cu11" },
+    ],
+    [
+        { extra = "gpu-cu11" },
+        { extra = "mlx" },
     ],
 ]
 

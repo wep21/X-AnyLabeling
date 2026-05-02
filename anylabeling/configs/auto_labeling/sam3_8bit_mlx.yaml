@@ -1,0 +1,8 @@
+type: segment_anything_3_mlx
+name: sam3_8bit_mlx-r20260502
+provider: Meta / Apple MLX
+display_name: Segment Anything 3 (MLX, 8bit)
+model_id: mlx-community/sam3-8bit
+sam_version: "3"
+conf_threshold: 0.5
+epsilon: 0.001

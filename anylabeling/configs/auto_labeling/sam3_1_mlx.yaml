@@ -1,0 +1,8 @@
+type: segment_anything_3_mlx
+name: sam3_1_mlx-r20260502
+provider: Meta / Apple MLX
+display_name: Segment Anything 3.1 (MLX, Apple Silicon)
+model_id: mlx-community/sam3.1-bf16
+sam_version: "3.1"
+conf_threshold: 0.5
+epsilon: 0.001
